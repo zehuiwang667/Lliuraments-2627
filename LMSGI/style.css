@@ -1,0 +1,75 @@
+/* Estils per a la tarja de membre de la yakuza */
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0d1117;
+    font-family: "Noto Sans", "Segoe UI", Arial, sans-serif;
+    color: #e6edf3;
+}
+
+.card {
+    width: 300px;
+    padding: 30px;
+    background-color: #161b22;
+    border: 2px solid #30363d;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid #58a6ff;
+    object-fit: cover;
+}
+
+.name {
+    margin: 20px 0 10px;
+    font-size: 1.5em;
+    color: #58a6ff;
+}
+
+.role {
+    margin: 0 0 20px;
+    font-style: italic;
+    color: #8b949e;
+}
+
+.bio p {
+    margin: 0;
+    line-height: 1.5;
+    font-size: 0.95em;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #30363d;
+    font-size: 0.8em;
+    line-height: 1.5;
+}
+
+.btn-contact {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    background-color: #238636;
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: background-color 0.3s;
+}
+
+.btn-contact:hover {
+    background-color: #2ea043;
+}
