@@ -1,0 +1,77 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  padding: 20px;
+}
+
+h1 {
+  color: #333;
+}
+
+/* Contenidors principals (mateixa classe, diferent id) */
+.contenidor {
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 2px solid #333;
+}
+
+#div-vermell { background-color: #ff6b6b; }
+#div-verd   { background-color: #6bff8f; }
+#div-blau   { background-color: #6bb8ff; }
+#div-groc   { background-color: #ffdb6b; }
+
+/* Tarja comuna (mateixa classe, diferent id) */
+.tarja {
+  background-color: #ffffff;
+  border-radius: 6px;
+  padding: 15px;
+  max-width: 300px;      /* no ocupa tot el div */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  border-left: 5px solid #333;
+  transition: all 0.3s ease;
+}
+
+.tarja h3 {
+  margin: 0 0 8px 0;
+  color: #222;
+}
+
+.tarja p {
+  margin: 0;
+  color: #555;
+}
+
+/* Classe extra que aplicarem via JS */
+.destacada {
+  background-color: #fffacd;
+  border-left-color: #e6a700;
+  transform: scale(1.05);
+}
+
+/* Classe per ocultar via JS */
+.ocult {
+  display: none;
+}
+
+/* Botonera */
+.controls {
+  margin-top: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.controls button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #333;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.controls button:hover {
+  background-color: #555;
+}
