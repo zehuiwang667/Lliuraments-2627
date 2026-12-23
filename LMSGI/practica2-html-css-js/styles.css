@@ -1,0 +1,172 @@
+/* Estils generals de la pàgina */
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: #222222;
+    margin: 20px;
+}
+
+h1 {
+    color: #245b8f;
+    text-align: center;
+}
+
+h2 {
+    margin-top: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    text-align: center;
+}
+
+th, td {
+    border: 1px solid #555555;
+    padding: 12px;
+}
+
+th {
+    background-color: #eeeeee;
+}
+
+/* Colors de les assignatures */
+.pax {
+    background-color: #f5a0a0;
+}
+
+.iso {
+    background-color: #ffd18a;
+}
+
+.ang {
+    background-color: #a9c8f5;
+}
+
+.gbd {
+    background-color: #f4ed83;
+}
+
+.ipo {
+    background-color: #a8edaa;
+}
+
+.lm {
+    background-color: #aaa4f5;
+}
+
+.tut {
+    background-color: #e9a6e9;
+}
+
+.fm {
+    background-color: #d3a1ed;
+}
+
+.pb {
+    background-color: #9de8e8;
+}
+
+.pati {
+    background-color: #dddddd;
+    font-weight: bold;
+}
+
+/* Formulari */
+form {
+    max-width: 400px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+}
+
+input {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+button {
+    padding: 9px 16px;
+    margin-top: 12px;
+    cursor: pointer;
+}
+
+/* Mode fosc */
+body.oscuro {
+    background-color: #222222;
+    color: #eeeeee;
+}
+
+body.oscuro h1 {
+    color: #9bc9ff;
+}
+
+body.oscuro th {
+    background-color: #444444;
+    color: white;
+}
+
+body.oscuro td {
+    color: #111111;
+}
+
+body.oscuro .pax {
+    background-color: #9b4545;
+    color: white;
+}
+
+body.oscuro .iso {
+    background-color: #a66c24;
+    color: white;
+}
+
+body.oscuro .ang {
+    background-color: #365f99;
+    color: white;
+}
+
+body.oscuro .gbd {
+    background-color: #8d8427;
+    color: white;
+}
+
+body.oscuro .ipo {
+    background-color: #347b3b;
+    color: white;
+}
+
+body.oscuro .lm {
+    background-color: #5550a0;
+    color: white;
+}
+
+body.oscuro .tut {
+    background-color: #914b91;
+    color: white;
+}
+
+body.oscuro .fm {
+    background-color: #80519a;
+    color: white;
+}
+
+body.oscuro .pb {
+    background-color: #347e7e;
+    color: white;
+}
+
+body.oscuro .pati {
+    background-color: #555555;
+    color: white;
+}
+
+body.oscuro input {
+    background-color: #444444;
+    color: white;
+    border: 1px solid #aaaaaa;
+}
