@@ -28,6 +28,6 @@ En el moment de fer l'horari i havien assignatures que només duraven 1 hora en 
 
 ## Captures
 
-- Mode clar: ![Mode clar](LMSGI/practica2-html-css-js/img/mode-fosc.png).
-- Mode fosc: ![Mode fosc](/img/mode-fosc.png).
-- Dades recollides: ![Dades recollides](/img/dades-recollides.png).
+![Mode clar](LMSGI/practica2-html-css-js/img/mode-fosc.png).
+![Mode fosc](/img/mode-fosc.png).
+![Dades recollides](/img/dades-recollides.png).
