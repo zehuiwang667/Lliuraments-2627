@@ -24,7 +24,7 @@ Finalment, he afegit un botó amb jQuery per poder cambiar el tema entre fosc o 
 
 ## Problemes
 
-En el moment de fer l'horari i havien assignatures que només duraven 1 hora en cop de 2 hores (per exemple IPO al dimecres només hi ha de 12:30 fins a 13:30, hi ha un forat a 13:30 fins a 14:30 que no hi ha classe, i no se com indicar de forma intuitiva visualment de que a 13:30 fins a 14:30 no hi ha classe.)
+En el moment de fer l'horari hi havien assignatures que només duraven 1 hora en cop de 2 hores (per exemple IPO al dimecres, només hi ha de 12:30 fins a 13:30, hi ha un forat a 13:30 fins a 14:30 que no hi ha classe, i no se com indicar de forma intuitiva visualment de que a 13:30 fins a 14:30 no hi ha classe.)
 
 ## Captures
 
